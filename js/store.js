@@ -77,7 +77,7 @@
   var pdp = $('#pdp'), sel = { p: null, c: 0, s: null, i: 0 };
   function openProduct(id, colorIndex) {
     var p = byId[id]; if (!p) return;
-    sel = { p: p, c: colorIndex || 0, s: p.sizes.length === 1 ? p.sizes[0] : null, i: 0 };
+    sel = { p: p, c: Math.max(0, Math.min(colorIndex || 0, p.colors.length - 1)), s: p.sizes.length === 1 ? p.sizes[0] : null, i: 0 };
     $('#pdpCat').textContent = p.category;
     $('#pdpName').textContent = p.name;
     $('#pdpPrice').textContent = money(p.price);
