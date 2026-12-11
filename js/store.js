@@ -352,6 +352,33 @@
     $$('.reveal').forEach(function (el) { io.observe(el); });
   } else $$('.reveal').forEach(function (el) { el.classList.add('in'); });
 
+  // ---------- tap a lookbook photo: shop everything the model wears ----------
+  $$('.looks .look').forEach(function (fig) {
+    var img = fig.querySelector('img'); if (!img) return;
+    img.style.cursor = 'pointer';
+    img.setAttribute('role', 'button');
+    img.addEventListener('click', function () {
+      var rows = '';
+      $$('.chip', fig).forEach(function (ch) {
+        var id = (ch.getAttribute('href') || '').split('#p/')[1], p = byId[id];
+        if (!p) return;
+        var c = p.colors[0];
+        rows += '<a class="look-line" href="#p/' + p.id + '"><img src="' + c.images[0] + '-sm.webp" alt="">' +
+          '<div><b>' + esc(p.name) + '</b><span class="fine">' + money(p.price) +
+          ' · tap to pick color and size</span></div></a>';
+      });
+      if (!rows) return;
+      $('#lookRows').innerHTML = rows;
+      $('#lookErr').textContent = '';
+      $('#lookAdd').hidden = true;
+      $('#lookH').textContent = 'Shop this look';
+      $('#lookDlg').showModal();
+    });
+  });
+  $('#lookRows').addEventListener('click', function (e) {
+    if (e.target.closest('a[href^="#p/"]')) $('#lookDlg').close();
+  });
+
   // ---------- deep links: #p/<id> opens that product ----------
   function route() { var m = location.hash.match(/^#p\/(.+)$/); if (m && byId[m[1]]) openProduct(m[1], 0); }
   window.addEventListener('hashchange', route); route();
