@@ -237,6 +237,33 @@
    "look": "assets/look/WC-STICKER"
   },
   {
+   "id": "bx-oneshoulder-bra",
+   "style": "BX-ONESH",
+   "name": "Blitz × WC One-Shoulder Bra",
+   "category": "Blitz × World Champs",
+   "price": 42,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "fabric": "Nylon and spandex stretch blend",
+   "weight": "230 g/m²",
+   "colors": [
+    {
+     "name": "Black",
+     "hex": "#141414",
+     "images": [
+      "assets/p/BX-ONESH/black-0"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "Blitz's asymmetric one-shoulder bra with the strappy cutout, carrying the palm and WORLD CHAMPIONSHIPS on the band. The one from the lookbook.",
+   "look": "assets/look/BX-ONESH"
+  },
+  {
    "id": "bx-crossback-bra",
    "style": "BX-BRA",
    "name": "Blitz × WC Crossback Bra",

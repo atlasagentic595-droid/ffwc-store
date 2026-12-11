@@ -193,8 +193,8 @@
   });
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[href^="#p/"]'); if (!a) return;
-    var id = a.getAttribute('href').slice(3); if (!byId[id]) return;
-    e.preventDefault(); openProduct(id, 0);
+    var part = a.getAttribute('href').slice(3).split('/'), id = part[0]; if (!byId[id]) return;
+    e.preventDefault(); openProduct(id, +(part[1] || 0));
   });
   document.addEventListener('click', function (e) { var o = e.target.closest('[data-open]'); if (o) { e.preventDefault(); $('#' + o.dataset.open).showModal(); } });
 
@@ -360,10 +360,11 @@
     img.addEventListener('click', function () {
       var rows = '';
       $$('.chip', fig).forEach(function (ch) {
-        var id = (ch.getAttribute('href') || '').split('#p/')[1], p = byId[id];
+        var part = ((ch.getAttribute('href') || '').split('#p/')[1] || '').split('/'),
+            id = part[0], p = byId[id];
         if (!p) return;
-        var c = p.colors[0];
-        rows += '<a class="look-line" href="#p/' + p.id + '"><img src="' + c.images[0] + '-sm.webp" alt="">' +
+        var c = p.colors[+(part[1] || 0)] || p.colors[0];
+        rows += '<a class="look-line" href="#p/' + p.id + (part[1] ? '/' + part[1] : '') + '"><img src="' + c.images[0] + '-sm.webp" alt="">' +
           '<div><b>' + esc(p.name) + '</b><span class="fine">' + money(p.price) +
           ' · tap to pick color and size</span></div></a>';
       });
@@ -380,6 +381,6 @@
   });
 
   // ---------- deep links: #p/<id> opens that product ----------
-  function route() { var m = location.hash.match(/^#p\/(.+)$/); if (m && byId[m[1]]) openProduct(m[1], 0); }
+  function route() { var m = location.hash.match(/^#p\/([^\/]+)(?:\/(\d+))?$/); if (m && byId[m[1]]) openProduct(m[1], +(m[2] || 0)); }
   window.addEventListener('hashchange', route); route();
 })();
