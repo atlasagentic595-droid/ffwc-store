@@ -221,7 +221,7 @@
   // ---------- fitting room: any top over any bottom on one model ----------
   (function () {
     var F = window.BLITZ_FIT, fitSec = $('#fit');
-    if (!F || !fitSec || !F.tops.length || !F.bottoms.length) { if (fitSec) fitSec.hidden = true; return; }
+    if (!F || !fitSec || !F.tops.length || !F.bottoms.length) { if (fitSec) fitSec.style.display = 'none'; return; }
     var stage = $('#fitStage'), topImg = $('#fitTop'), botImg = $('#fitBot'), scan = $('#fitScan');
     var view = 'front', cur = { t: 0, b: 0, tc: 0, bc: 0 }, busy = false, lastTop = null, lastBot = null, pending = null;
     function railItem(kind, x, i) {
@@ -370,7 +370,7 @@
       if (!rows) return;
       $('#lookRows').innerHTML = rows;
       $('#lookErr').textContent = '';
-      $('#lookAdd').hidden = true;
+      $('#lookAdd').style.display = 'none';
       $('#lookH').textContent = 'Shop this look';
       $('#lookDlg').showModal();
     });
