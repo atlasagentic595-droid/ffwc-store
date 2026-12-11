@@ -35,7 +35,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .notice{background:var(--ink);color:#fff;text-align:center;font-size:13px;font-weight:600;padding:9px 16px;letter-spacing:.02em}
 .top{position:sticky;top:0;z-index:30;background:rgba(247,247,245,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .top-in{display:flex;align-items:center;gap:28px;height:66px}
-.logo img{height:34px;width:auto}
+.logo img{height:42px;width:auto}
 .cats{display:flex;gap:22px;margin:0 auto}
 .cats a{text-decoration:none;font-weight:600;font-size:14.5px;padding:6px 0;border-bottom:2px solid transparent}
 .cats a:hover,.cats a[aria-current=true]{border-color:var(--ink)}
