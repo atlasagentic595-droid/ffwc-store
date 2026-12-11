@@ -339,10 +339,12 @@ html.intro .intro-ov{display:flex;position:fixed;inset:0;z-index:999;flex-direct
 .look-row2{grid-template-columns:repeat(2,1fr);margin-top:14px}
 @media (max-width:820px){.look-row2{grid-template-columns:1fr}.look-wide figcaption{position:static;padding:10px}}
 
-/* FFWC text logo */
+/* FFWC logo: the real tournament badge beside the wordmark */
+.logo-bx{display:flex;align-items:center;gap:10px;text-decoration:none;margin:0}
+.logo-bx img{border-radius:50%;flex:none}
 .logo-tx{display:flex;flex-direction:column;line-height:1;text-decoration:none}
-.logo-tx b{font-family:var(--display);font-weight:400;font-size:22px;letter-spacing:.06em}
-.logo-tx span{font-family:var(--display);font-size:22px;letter-spacing:.06em;color:var(--pink)}
+.logo-tx b{font-family:var(--display);font-weight:400;font-size:15px;letter-spacing:.07em}
+.logo-tx span{font-family:var(--display);font-size:15px;letter-spacing:.07em;color:var(--pink)}
 .logo-tx em{font-style:normal;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);margin-top:3px}
 .foot .logo-tx b{color:#fff}
 .foot .logo-tx em{color:#9a9a96}
