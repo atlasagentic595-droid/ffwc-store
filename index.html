@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/store.css?v=2">
+<link rel="stylesheet" href="css/store.css?v=3">
 </head>
 <body>
 <a class="skip" href="#shop">Skip to products</a>
@@ -31,6 +31,7 @@
       <a href="#shop" data-cat="Tees &amp; Hoodies">Tees &amp; Hoodies</a>
       <a href="#shop" data-cat="Hats">Hats</a>
       <a href="#shop" data-cat="Youth">Youth</a>
+      <a href="#shop" data-cat="Blitz × World Champs" class="nav-collab">Blitz × WC <em>New</em></a>
     </nav>
     <button class="bag-btn" id="bagBtn" aria-label="Open your bag, 0 items"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="bag-n" id="bagN">0</span></button>
   </div>
@@ -76,6 +77,27 @@
     </div>
     <p class="count" id="count" aria-live="polite"></p>
     <div class="grid" id="grid"></div>
+  </section>
+
+
+  <!-- BLITZ x WORLD CHAMPS COLLAB -->
+  <section class="collab reveal" id="collab" aria-labelledby="collab-h">
+    <div class="wrap collab-in">
+      <div class="collab-copy">
+        <p class="eyebrow">The collab</p>
+        <h2 class="h2" id="collab-h">Blitz <span class="x">X</span> World Champs.</h2>
+        <p>Blitz Athletic's activewear, stamped for the tournament. Four Blitz staples — the crossback bra,
+        bike short, cropped zip and high-rise legging — each carrying a small palm and WORLD CHAMPS mark
+        at the hem. You can't get these on the Blitz store.</p>
+        <a class="btn btn-pink" href="#shop" data-cat="Blitz × World Champs">Shop the collab</a>
+      </div>
+      <div class="collab-grid" aria-hidden="true">
+        <img src="assets/p/BX-BRA/black-0-sm.webp" alt="" loading="lazy">
+        <img src="assets/p/BX-SHORT/black-0-sm.webp" alt="" loading="lazy">
+        <img src="assets/p/BX-ZIP/black-0-sm.webp" alt="" loading="lazy">
+        <img src="assets/p/BX-LEG/black-0-sm.webp" alt="" loading="lazy">
+      </div>
+    </div>
   </section>
 
   <!-- LOOKBOOK -->
@@ -190,7 +212,7 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="data/catalog.js?v=2"></script>
-<script src="js/store.js?v=2"></script>
+<script src="data/catalog.js?v=3"></script>
+<script src="js/store.js?v=3"></script>
 </body>
 </html>
