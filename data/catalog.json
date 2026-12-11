@@ -148,10 +148,17 @@
      "images": [
       "assets/p/WC-HOOD/black-0"
      ]
+    },
+    {
+     "name": "White",
+     "hex": "#f4f2ee",
+     "images": [
+      "assets/p/WC-HOOD/white-0"
+     ]
     }
    ],
    "video": null,
-   "blurb": "Sideline warm-ups, early flights home, cold practice nights. The heavyweight hoodie wearing the official emblem.",
+   "blurb": "Sideline warm-ups, early flights home, cold practice nights. The heavyweight hoodie with the official emblem — in black with the big chest print, or white with the full-color crest.",
    "look": "assets/look/WC-HOOD"
   },
   {
