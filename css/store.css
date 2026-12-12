@@ -437,3 +437,7 @@ html.intro .intro-ov{display:flex;position:fixed;inset:0;z-index:999;flex-direct
 /* header: full emblem, nothing cropped */
 .logo-em img{height:62px!important;width:auto}
 @media (max-width:820px){.logo-em img{height:54px!important}}
+
+/* phone: the championship football sits bottom right instead of the floating emblem */
+.hx-ball{display:none}
+@media (max-width:820px){.hx-emblem{display:none!important}.hx-ball{display:block;position:absolute;right:-6%;bottom:2%;width:62%;height:auto;z-index:1;pointer-events:none}}
