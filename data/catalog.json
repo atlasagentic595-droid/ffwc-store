@@ -23,7 +23,7 @@
     }
    ],
    "video": null,
-   "blurb": "Double-wall stainless steel with the official emblem on the front. Cold through a whole tournament day in the Orlando sun.",
+   "blurb": "Double-wall stainless steel with the official emblem on the front. Cold through a whole tournament day in the sun.",
    "look": "assets/look/WC-BOTTLE"
   },
   {
@@ -191,7 +191,7 @@
   {
    "id": "orlando-snapback",
    "style": "WC-HAT",
-   "name": "Orlando Snapback",
+   "name": "Championship Snapback",
    "category": "Hats",
    "price": 28,
    "sizes": [
@@ -209,7 +209,7 @@
     }
    ],
    "video": null,
-   "blurb": "Structured black snapback with the official tournament emblem stitched on the front. Sun's out in Orlando.",
+   "blurb": "Structured black snapback with the official tournament emblem stitched on the front. Built for tournament weekends in the sun.",
    "look": "assets/look/WC-HAT"
   },
   {
