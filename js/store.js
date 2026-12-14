@@ -6,7 +6,6 @@
   var money = function (n) { return '$' + n.toFixed(n % 1 ? 2 : 0); };
   var C = window.BLITZ_CATALOG, P = C.products, byId = {};
   P.forEach(function (p) { byId[p.id] = p; });
-  var BX = 'Blitz × World Champs';
   var CATS = ['Drinkware', 'Bags', 'Tees & Hoodies', 'Hats', 'Stickers', 'Youth'];
   $('#yr').textContent = new Date().getFullYear();
 
@@ -15,7 +14,7 @@
 
   // ---------- categories ----------
   var CAT_IMG = { Drinkware: 'WC-BOTTLE', Bags: 'WC-TOTE', 'Tees & Hoodies': 'WC-TEE',
-                  Hats: 'WC-HAT', Stickers: 'WC-STICKER', Youth: 'WC-YTH', 'Blitz × World Champs': 'BX-LEG' };
+                  Hats: 'WC-HAT', Stickers: 'WC-STICKER', Youth: 'WC-YTH' };
   $('#catRow').innerHTML = CATS.map(function (c) {
     var p = P.filter(function (x) { return x.style === CAT_IMG[c]; })[0] ||
             P.filter(function (x) { return x.category === c; })[0];
@@ -41,19 +40,18 @@
       '<div class="dots">' + dots + '</div></article>';
   }
   function renderGrid() {
-    var list = P.filter(function (p) { return p.category !== BX && (current === 'all' || p.category === current); });
+    var list = P.filter(function (p) { return current === 'all' || p.category === current; });
     $('#grid').innerHTML = list.map(card).join('');
     $('#count').textContent = list.length + ' product' + (list.length === 1 ? '' : 's');
     $$('#filters button').forEach(function (b) { b.setAttribute('aria-selected', b.dataset.cat === current); });
     $$('.cats a').forEach(function (a) { a.setAttribute('aria-current', a.dataset.cat === current); });
   }
   renderGrid();
-  $('#bxGrid').innerHTML = P.filter(function (p) { return p.category === BX; }).map(card).join('');
   document.addEventListener('click', function (e) {
     var f = e.target.closest('[data-cat]');
     if (f) { current = f.dataset.cat; renderGrid(); }
   });
-  $$('#grid, #bxGrid').forEach(function (g) { g.addEventListener('click', function (e) {
+  $$('#grid').forEach(function (g) { g.addEventListener('click', function (e) {
     var cardEl = e.target.closest('.card'); if (!cardEl) return;
     var p = byId[cardEl.dataset.id], dot = e.target.closest('[data-dot]'), qa = e.target.closest('[data-qa]');
     if (qa) { e.stopPropagation(); addToBag(p, +(cardEl.dataset.color || 0), qa.dataset.qa); return; }
@@ -69,7 +67,7 @@
     }
     openProduct(p.id, +(cardEl.dataset.color || 0));
   }); });
-  $$('#grid, #bxGrid').forEach(function (g) { g.addEventListener('keydown', function (e) {
+  $$('#grid').forEach(function (g) { g.addEventListener('keydown', function (e) {
     if (e.key !== 'Enter' && e.key !== ' ') return;
     var cardEl = e.target.closest('.card'); if (!cardEl || e.target !== cardEl) return;
     e.preventDefault(); openProduct(cardEl.dataset.id, +(cardEl.dataset.color || 0));
@@ -336,13 +334,13 @@
 
   // ---------- card tilt + light glare (mouse only) ----------
   if (matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches) {
-    $$('#grid, #bxGrid').forEach(function (g) { g.addEventListener('mousemove', function (e) {
+    $$('#grid').forEach(function (g) { g.addEventListener('mousemove', function (e) {
       var ph = e.target.closest('.ph'); if (!ph) return;
       var r = ph.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
       ph.style.setProperty('--ry', ((x - .5) * 7).toFixed(2) + 'deg'); ph.style.setProperty('--rx', ((.5 - y) * 7).toFixed(2) + 'deg');
       ph.style.setProperty('--gx', (x * 100).toFixed(1) + '%'); ph.style.setProperty('--gy', (y * 100).toFixed(1) + '%');
     }); });
-    $$('#grid, #bxGrid').forEach(function (g) { g.addEventListener('mouseout', function (e) {
+    $$('#grid').forEach(function (g) { g.addEventListener('mouseout', function (e) {
       var ph = e.target.closest('.ph'); if (ph && !ph.contains(e.relatedTarget)) { ph.style.setProperty('--rx', '0deg'); ph.style.setProperty('--ry', '0deg'); }
     }); });
   }
