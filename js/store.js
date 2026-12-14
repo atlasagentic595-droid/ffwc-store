@@ -6,7 +6,7 @@
   var money = function (n) { return '$' + n.toFixed(n % 1 ? 2 : 0); };
   var C = window.BLITZ_CATALOG, P = C.products, byId = {};
   P.forEach(function (p) { byId[p.id] = p; });
-  var CATS = ['Drinkware', 'Bags', 'Tees & Hoodies', 'Hats', 'Stickers', 'Youth'];
+  var CATS = ['Drinkware', 'Bags', 'Tees & Hoodies', 'Youth'];
   $('#yr').textContent = new Date().getFullYear();
 
   // ---------- toast ----------
@@ -14,7 +14,7 @@
 
   // ---------- categories ----------
   var CAT_IMG = { Drinkware: 'WC-BOTTLE', Bags: 'WC-TOTE', 'Tees & Hoodies': 'WC-TEE',
-                  Hats: 'WC-HAT', Stickers: 'WC-STICKER', Youth: 'WC-YTH' };
+                  Youth: 'WC-YTH' };
   $('#catRow').innerHTML = CATS.map(function (c) {
     var p = P.filter(function (x) { return x.style === CAT_IMG[c]; })[0] ||
             P.filter(function (x) { return x.category === c; })[0];
