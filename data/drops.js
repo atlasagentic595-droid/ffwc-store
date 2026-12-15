@@ -1,0 +1,1 @@
+window.FFWC_DROP = {"dropDay": 15, "dropHour": 19, "justDroppedDays": 7, "latest": {"name": "Team Duffel \u00b7 Championship Snapback \u00b7 Sticker Pack", "href": "#p/team-duffel", "at": "2026-12-15T09:00:00-05:00"}};

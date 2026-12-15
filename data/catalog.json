@@ -71,7 +71,7 @@
     }
    ],
    "video": null,
-   "blurb": "Flags, cleats, a bottle and a hoodie — cinch it and go. The bag every player carries between fields.",
+   "blurb": "Flags, cleats, a bottle and a hoodie \u2014 cinch it and go. The bag every player carries between fields.",
    "look": "assets/look/WC-DRAW"
   },
   {
@@ -88,7 +88,7 @@
     "2XL"
    ],
    "fabric": "Heavyweight ring-spun cotton",
-   "weight": "240 g/m²",
+   "weight": "240 g/m\u00b2",
    "colors": [
     {
      "name": "Black",
@@ -116,7 +116,7 @@
     "2XL"
    ],
    "fabric": "Brushed fleece, cotton-poly",
-   "weight": "350 g/m²",
+   "weight": "350 g/m\u00b2",
    "colors": [
     {
      "name": "Black",
@@ -134,7 +134,7 @@
     }
    ],
    "video": null,
-   "blurb": "Sideline warm-ups, early flights home, cold practice nights. The heavyweight hoodie with the official emblem — in black with the big chest print, or white with the full-color crest.",
+   "blurb": "Sideline warm-ups, early flights home, cold practice nights. The heavyweight hoodie with the official emblem \u2014 in black with the big chest print, or white with the full-color crest.",
    "look": "assets/look/WC-HOOD"
   },
   {
@@ -150,7 +150,7 @@
     "YXL"
    ],
    "fabric": "Soft ring-spun cotton",
-   "weight": "180 g/m²",
+   "weight": "180 g/m\u00b2",
    "colors": [
     {
      "name": "Navy",
@@ -163,6 +163,78 @@
    "video": null,
    "blurb": "For the players. Sunset, palms and a football on a soft navy tee in true youth sizes.",
    "look": "assets/look/WC-YTH"
+  },
+  {
+   "id": "team-duffel",
+   "style": "WC-DUFFEL",
+   "name": "Team Duffel",
+   "category": "Bags",
+   "price": 95,
+   "sizes": [
+    "One size"
+   ],
+   "fabric": "All-over print polyester, shoulder strap",
+   "weight": null,
+   "colors": [
+    {
+     "name": "Black",
+     "hex": "#141414",
+     "images": [
+      "assets/p/WC-DUFFEL/black-0"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "Tournament weekends mean early flights and full trunks. The duffel takes all of it, with the emblem front and center.",
+   "look": "assets/look/WC-DUFFEL"
+  },
+  {
+   "id": "orlando-snapback",
+   "style": "WC-HAT",
+   "name": "Championship Snapback",
+   "category": "Hats",
+   "price": 28,
+   "sizes": [
+    "One size"
+   ],
+   "fabric": "Structured six-panel, snap closure, stitched emblem",
+   "weight": null,
+   "colors": [
+    {
+     "name": "Navy",
+     "hex": "#1b2436",
+     "images": [
+      "assets/p/WC-HAT/black-0"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "Structured navy snapback with the palms-and-football mark stitched on the front. Built for tournament weekends in the sun.",
+   "look": "assets/look/WC-HAT"
+  },
+  {
+   "id": "sticker-pack",
+   "style": "WC-STICKER",
+   "name": "Sticker Pack",
+   "category": "Stickers",
+   "price": 8,
+   "sizes": [
+    "One sheet"
+   ],
+   "fabric": "Kiss-cut vinyl sheet, glossy",
+   "weight": null,
+   "colors": [
+    {
+     "name": "Mixed",
+     "hex": "#e05a1b",
+     "images": [
+      "assets/p/WC-STICKER/mixed-2"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "The emblem and the varsity wordmark on one kiss-cut sheet. Water bottles and travel cases, consider yourselves claimed.",
+   "look": "assets/look/WC-STICKER"
   }
  ]
 }

@@ -20,6 +20,7 @@
 <a class="skip" href="#shop">Skip to products</a>
 
 <div class="notice" role="note">Blitz × World Champs collab coming soon. The official collection is here.</div>
+<a class="dropbar" id="dropbar" href="#shop" hidden></a>
 
 <header class="top" id="top">
   <div class="wrap top-in">
@@ -211,8 +212,39 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="data/catalog.js?v=10"></script>
-<script src="data/shopify.js?v=1"></script>
-<script src="js/store.js?v=9"></script>
+<script src="data/catalog.js?v=11"></script>
+<script src="data/shopify.js?v=2"></script>
+<script src="data/drops.js?v=1"></script>
+<script>
+(function () {
+  var cfg = window.FFWC_DROP; var bar = document.getElementById('dropbar');
+  if (!cfg || !bar) return;
+  function nextDrop(from) {
+    var d = new Date(from.getFullYear(), from.getMonth(), cfg.dropDay, cfg.dropHour, 0, 0);
+    if (d <= from) d = new Date(from.getFullYear(), from.getMonth() + 1, cfg.dropDay, cfg.dropHour, 0, 0);
+    return d;
+  }
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function tick() {
+    var now = new Date();
+    var last = cfg.latest && new Date(cfg.latest.at);
+    if (last && now - last < cfg.justDroppedDays * 864e5 && now >= last) {
+      bar.innerHTML = 'JUST DROPPED \u2014 ' + cfg.latest.name + ' \u2192';
+      bar.setAttribute('href', cfg.latest.href || '#shop');
+      bar.hidden = false; return;
+    }
+    var d = nextDrop(now), ms = d - now;
+    var days = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5),
+        m = Math.floor(ms % 36e5 / 6e4), sec = Math.floor(ms % 6e4 / 1e3);
+    bar.innerHTML = 'NEXT DROP \u2014 new gear lands ' +
+      d.toLocaleDateString(undefined, { month: 'short', day: 'numeric' }) +
+      ' \u00b7 <b>' + days + 'd ' + pad(h) + 'h ' + pad(m) + 'm ' + pad(sec) + 's</b>';
+    bar.setAttribute('href', '#shop');
+    bar.hidden = false;
+  }
+  tick(); setInterval(tick, 1000);
+})();
+</script>
+<script src="js/store.js?v=10"></script>
 </body>
 </html>
