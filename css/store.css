@@ -462,7 +462,7 @@ html.intro .intro-ov{display:flex;position:fixed;inset:0;z-index:999;flex-direct
 .band-copy{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(28px,4vw,56px)}
 .band-copy:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(8,10,8,.72));pointer-events:none;margin:0 calc(50% - 50vw)}
 .band-copy>*{position:relative}
-.band .eyebrow{color:var(--pink)}
+.band .eyebrow{color:#fff;align-self:flex-start;background:rgba(10,12,10,.45);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16)}
 .band .h2{color:#fff;margin:4px 0 14px}
 .band-p{max-width:38em;color:#e4e2dd;margin:0 0 20px;font-size:16.5px}
 .band-chips{display:flex;flex-wrap:wrap;gap:10px}

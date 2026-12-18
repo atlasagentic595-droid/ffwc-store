@@ -83,7 +83,7 @@
     $('#pdpName').textContent = p.name;
     $('#pdpPrice').textContent = money(p.price);
     $('#pdpBlurb').textContent = p.blurb;
-    $('#pdpSpecs').innerHTML = '<li>' + esc(p.fabric) + '</li><li>Fabric weight ' + esc(p.weight) + '</li><li>Sizes ' + esc(p.sizes.join(', ')) + '</li><li>Style ' + esc(p.style) + '</li>';
+    $('#pdpSpecs').innerHTML = '<li>' + esc(p.fabric) + '</li>' + (p.weight ? '<li>Fabric weight ' + esc(p.weight) + '</li>' : '') + '<li>Sizes ' + esc(p.sizes.join(', ')) + '</li><li>Style ' + esc(p.style) + '</li>';
     $('#pdpSizes').innerHTML = p.sizes.map(function (s) { return '<button type="button" role="radio" aria-checked="' + (s === sel.s) + '" data-size="' + s + '">' + s + '</button>'; }).join('');
     $('#pdpErr').textContent = '';
     var vw = $('#pdpVideoWrap'), v = $('#pdpVideo');
