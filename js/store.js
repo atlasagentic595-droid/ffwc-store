@@ -6,15 +6,16 @@
   var money = function (n) { return '$' + n.toFixed(n % 1 ? 2 : 0); };
   var C = window.BLITZ_CATALOG, P = C.products, byId = {};
   P.forEach(function (p) { byId[p.id] = p; });
-  var CATS = ['Drinkware', 'Bags', 'Tees & Hoodies', 'Youth', 'Hats', 'Stickers'];
+  var CATS = ['Game Day', 'Tees & Hoodies', 'Youth', 'Hats', 'Bags', 'Drinkware', 'Stickers'];
   $('#yr').textContent = new Date().getFullYear();
 
   // ---------- toast ----------
   function toast(t) { var el = $('#toast'); el.textContent = t; el.classList.add('on'); clearTimeout(el._t); el._t = setTimeout(function () { el.classList.remove('on'); }, 2200); }
 
   // ---------- categories ----------
-  var CAT_IMG = { Drinkware: 'WC-BOTTLE', Bags: 'WC-TOTE', 'Tees & Hoodies': 'WC-TEE',
-                  Youth: 'WC-YTH', Hats: 'WC-HAT', Stickers: 'WC-STICKER' };
+  var CAT_IMG = { 'Game Day': 'WC-JERSEY', Drinkware: 'WC-BOTTLE', Bags: 'WC-TOTE',
+                  'Tees & Hoodies': 'WC-TEE', Youth: 'WC-YHOOD', Hats: 'WC-HAT',
+                  Stickers: 'WC-STICKER' };
   $('#catRow').innerHTML = CATS.map(function (c) {
     var p = P.filter(function (x) { return x.style === CAT_IMG[c]; })[0] ||
             P.filter(function (x) { return x.category === c; })[0];

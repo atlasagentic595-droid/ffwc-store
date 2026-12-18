@@ -71,7 +71,7 @@
     }
    ],
    "video": null,
-   "blurb": "Flags, cleats, a bottle and a hoodie \u2014 cinch it and go. The bag every player carries between fields.",
+   "blurb": "Flags, cleats, a bottle and a hoodie — cinch it and go. The bag every player carries between fields.",
    "look": "assets/look/WC-DRAW"
   },
   {
@@ -88,13 +88,14 @@
     "2XL"
    ],
    "fabric": "Heavyweight ring-spun cotton",
-   "weight": "240 g/m\u00b2",
+   "weight": "240 g/m²",
    "colors": [
     {
      "name": "Black",
      "hex": "#141414",
      "images": [
-      "assets/p/WC-TEE/black-0"
+      "assets/p/WC-TEE/black-0",
+      "assets/p/WC-TEE/black-1"
      ]
     }
    ],
@@ -116,13 +117,15 @@
     "2XL"
    ],
    "fabric": "Brushed fleece, cotton-poly",
-   "weight": "350 g/m\u00b2",
+   "weight": "350 g/m²",
    "colors": [
     {
      "name": "Black",
      "hex": "#141414",
      "images": [
-      "assets/p/WC-HOOD/black-0"
+      "assets/p/WC-HOOD/black-0",
+      "assets/p/WC-HOOD/black-1",
+      "assets/p/WC-HOOD/black-2"
      ]
     },
     {
@@ -134,7 +137,7 @@
     }
    ],
    "video": null,
-   "blurb": "Sideline warm-ups, early flights home, cold practice nights. The heavyweight hoodie with the official emblem \u2014 in black with the big chest print, or white with the full-color crest.",
+   "blurb": "Sideline warm-ups, early flights home, cold practice nights. The heavyweight hoodie with the official emblem — in black with the big chest print, or white with the full-color crest.",
    "look": "assets/look/WC-HOOD"
   },
   {
@@ -150,13 +153,14 @@
     "YXL"
    ],
    "fabric": "Soft ring-spun cotton",
-   "weight": "180 g/m\u00b2",
+   "weight": "180 g/m²",
    "colors": [
     {
      "name": "Navy",
      "hex": "#1e2b4a",
      "images": [
-      "assets/p/WC-YTH/navy-1"
+      "assets/p/WC-YTH/navy-1",
+      "assets/p/WC-YTH/navy-2"
      ]
     }
    ],
@@ -204,7 +208,8 @@
      "name": "Navy",
      "hex": "#1b2436",
      "images": [
-      "assets/p/WC-HAT/black-0"
+      "assets/p/WC-HAT/black-0",
+      "assets/p/WC-HAT/black-1"
      ]
     }
    ],
@@ -235,6 +240,183 @@
    "video": null,
    "blurb": "The emblem and the varsity wordmark on one kiss-cut sheet. Water bottles and travel cases, consider yourselves claimed.",
    "look": "assets/look/WC-STICKER"
+  },
+  {
+   "id": "replica-game-jersey",
+   "style": "WC-JERSEY",
+   "name": "Replica Game Jersey",
+   "category": "Game Day",
+   "price": 48,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "fabric": "Recycled athletic mesh, V-neck",
+   "weight": null,
+   "colors": [
+    {
+     "name": "White",
+     "hex": "#f4f2ee",
+     "images": [
+      "assets/p/WC-JERSEY/white-0",
+      "assets/p/WC-JERSEY/white-1",
+      "assets/p/WC-JERSEY/white-2"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "The jersey of the tournament: breathable mesh with the emblem on the chest and the wordmark across the back. What the champions wear in Orlando.",
+   "look": "assets/look/WC-JERSEY"
+  },
+  {
+   "id": "mesh-game-shorts",
+   "style": "WC-SHORT",
+   "name": "Mesh Game Shorts",
+   "category": "Game Day",
+   "price": 38,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "fabric": "Recycled athletic mesh, drawstring waist",
+   "weight": null,
+   "colors": [
+    {
+     "name": "Black",
+     "hex": "#141414",
+     "images": [
+      "assets/p/WC-SHORT/black-0",
+      "assets/p/WC-SHORT/black-1"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "Game-weight mesh shorts with the emblem on the leg. Pair them with the jersey and you're in uniform.",
+   "look": "assets/look/WC-SHORT"
+  },
+  {
+   "id": "performance-tee",
+   "style": "WC-DRIFIT",
+   "name": "Performance Tee",
+   "category": "Game Day",
+   "price": 34,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "fabric": "Moisture-wicking performance polyester",
+   "weight": "115 g/m²",
+   "colors": [
+    {
+     "name": "Navy",
+     "hex": "#1f3045",
+     "images": [
+      "assets/p/WC-DRIFIT/navy-0",
+      "assets/p/WC-DRIFIT/navy-1"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "The training tee: light, fast-drying technical fabric with the full-color emblem. Made for two-a-days in the Florida sun.",
+   "look": "assets/look/WC-DRIFIT"
+  },
+  {
+   "id": "champs-crewneck",
+   "style": "WC-CREW",
+   "name": "Champs Crewneck",
+   "category": "Tees & Hoodies",
+   "price": 45,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "fabric": "Heavyweight fleece, 50/50 blend",
+   "weight": "330 g/m²",
+   "colors": [
+    {
+     "name": "Heather Grey",
+     "hex": "#b6b8b5",
+     "images": [
+      "assets/p/WC-CREW/grey-0",
+      "assets/p/WC-CREW/grey-1"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "The classic heather crewneck with the wordmark straight across the chest. Film sessions, team flights, Saturday mornings.",
+   "look": "assets/look/WC-CREW"
+  },
+  {
+   "id": "champs-long-sleeve",
+   "style": "WC-LS",
+   "name": "Champs Long Sleeve",
+   "category": "Tees & Hoodies",
+   "price": 34,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "fabric": "Heavyweight ring-spun cotton",
+   "weight": "180 g/m²",
+   "colors": [
+    {
+     "name": "White",
+     "hex": "#f4f2ee",
+     "images": [
+      "assets/p/WC-LS/white-0",
+      "assets/p/WC-LS/white-1",
+      "assets/p/WC-LS/white-2"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "The wordmark across the chest, the full emblem across the back. The long sleeve that looks better walking away.",
+   "look": "assets/look/WC-LS"
+  },
+  {
+   "id": "youth-champs-hoodie",
+   "style": "WC-YHOOD",
+   "name": "Youth Champs Hoodie",
+   "category": "Youth",
+   "price": 45,
+   "sizes": [
+    "YS",
+    "YM",
+    "YL",
+    "YXL"
+   ],
+   "fabric": "Brushed fleece, youth sizes",
+   "weight": "280 g/m²",
+   "colors": [
+    {
+     "name": "Navy",
+     "hex": "#1e2b4a",
+     "images": [
+      "assets/p/WC-YHOOD/navy-0",
+      "assets/p/WC-YHOOD/navy-1"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "The warm-up hoodie in true kids' sizes, with the full-color emblem on the chest. Sideline mornings start here.",
+   "look": "assets/look/WC-YHOOD"
   }
  ]
 }
